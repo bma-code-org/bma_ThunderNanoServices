@@ -33,6 +33,10 @@ jobs:
           blackducksca_token: ${{ secrets.BLACKDUCKSCA_TOKEN }}
         env:
           DETECT_BLACKDUCK_SIGNATURE_SCANNER_SNIPPET_MATCHING: SNIPPET_MATCHING
+          
+          # Generate SARIF
+          BLACKDUCKSCA_REPORTS_SARIF_CREATE: true
+          
           ### SCAN CONFIGURATION: Uncomment below to enable
           # blackducksca_waitForScan: true # Wait for scan completion before proceeding
 
